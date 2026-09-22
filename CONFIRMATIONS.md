@@ -4,16 +4,13 @@ These items are intentionally marked in the policy (or left as placeholders)
 because the exact production configuration is not yet confirmed. Nothing below
 is invented — each point needs a decision or a fact only the owner can supply.
 
-## 1. Contact address (section 9 of the policy)
+~~1. Contact address~~ — **resolved** (rajkumarraju60433@gmail.com, see below).
 
-The "Contact" line in `index.html` is a clearly marked placeholder:
+## 1. Contact address (section 9 of the policy) — RESOLVED
 
-```
-[ contact email to be published here — placeholder pending ]
-```
-
-Required before the policy can be linked from the app / Play Console:
-a real, monitored email address (e.g. a `rkdevstudios…` address).
+Official support/contact address: **rajkumarraju60433@gmail.com**
+(published in section 9 of the policy as a `mailto:` link; also used by the
+app's Settings → Contact & Support row).
 
 ## 2. Production advertising configuration (section 5 of the policy)
 
