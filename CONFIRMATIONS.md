@@ -12,6 +12,10 @@ Official support/contact address: **rajkumarraju60433@gmail.com**
 (published in section 9 of the policy as a `mailto:` link; also used by the
 app's Settings → Contact & Support row).
 
+Display rule (matches the Android app): the address is **never rendered as
+visible text** on the page — the link text is "Contact Support"; the address
+exists only in the `mailto:` target.
+
 ## 2. Production advertising configuration (section 5 of the policy)
 
 Section 5 states that Craggy Games itself operates no servers and collects no
