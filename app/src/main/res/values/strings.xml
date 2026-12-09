@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Craggy Games</string>
+    <string name="home_title">Craggy Games</string>
+    <string name="search_games">Search games…</string>
+    <string name="featured">Featured</string>
+    <string name="all_games">All Games</string>
+    <string name="popular">Popular</string>
+    <string name="no_results">No games found</string>
+    <string name="loading_game">Loading game…</string>
+</resources>

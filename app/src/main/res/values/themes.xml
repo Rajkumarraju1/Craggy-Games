@@ -1,0 +1,11 @@
+<resources>
+    <!-- Base application theme.
+         Deliberately dark (the app is dark-themed in both light and dark system modes).
+         All real color theming happens in Compose; this only covers the launch window
+         before the first Compose frame, and the WebView game screen. -->
+    <style name="Theme.CraggyGames" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
